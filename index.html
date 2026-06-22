@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>College Attendance — Responsive UI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>College Attendance</h1>
+      <p class="lead">Clean, responsive frontend for taking class attendance.</p>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="card overview">
+      <h2>Key Skills</h2>
+      <div class="skills">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">Responsive Design</span>
+        <span class="chip">Accessibility</span>
+      </div>
+      <p class="muted">UI basics: clear layout, readable type, large touch targets.</p>
+    </section>
+
+    <section class="card attendance">
+      <div class="attendance-header">
+        <h2>Today's Attendance</h2>
+        <div class="controls">
+          <button id="toggleAll" class="btn">Toggle All</button>
+          <button id="reset" class="btn ghost">Reset</button>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div><strong id="presentCount">0</strong> Present</div>
+        <div><strong id="absentCount">0</strong> Absent</div>
+      </div>
+
+      <ul id="studentList" class="student-list" aria-live="polite"></ul>
+
+      <form id="addForm" class="add-form" aria-label="Add student">
+        <input id="studentName" type="text" placeholder="Add student name" required />
+        <button class="btn">Add</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Built with focus on clarity and responsiveness.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
